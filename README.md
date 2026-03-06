@@ -45,6 +45,8 @@ u can find it by inspecting the browsers api's when entering the [website]([url]
 Example request:
 
 https://firebasestorage.googleapis.com/v0/b/firebase-crosswords-heb.appspot.com/o/crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json
+or
+https://firebasestorage.googleapis.com/v0/b/firebase-crosswords-heb.appspot.com/o/crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json?alt=media&token=07daaf72-81a9-4ab2-a982-ca4802b72b7d
 
 Run:
 
