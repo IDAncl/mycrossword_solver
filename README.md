@@ -40,7 +40,7 @@ python crossword.py
 
 Option 2 — Use an API Request for a certain puzzel
 
-If you already captured the API request (for example using Charles Proxy, browser DevTools, or another proxy), you can pass it directly. 
+If you already captured the API request (for example using Charles Proxy, browser DevTools, or another proxy), you can find the date in the request. 
 u can find it by inspecting the browsers api's when entering the [website]([url](https://xword.co.il/)).
 
 Example request:
