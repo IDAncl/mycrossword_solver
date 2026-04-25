@@ -1,23 +1,24 @@
-🧩 Crossword Solver
+## 🧩 Crossword Solver
 
 A small tool that automatically fetches and solves the daily crossword puzzle.
 
 The program retrieves the crossword data directly from the puzzle API and formats it into a readable grid.
 You can either load today's crossword automatically or provide a specific crossword API request.
 
-✨ Features
+## ✨ Features
 
-📅 Get today's crossword automatically
+### 📅 Get today's crossword automatically
 
-🔗 Load crossword from an API request
+### 🔗 Load crossword from an API request
 
-🧱 Formats crossword into a clean grid
+### 🧱 Formats crossword into a clean grid
 
-⚡ Fast JSON parsing
+### ⚡ Fast JSON parsing
 
-🧰 Works locally without browser automation
+### 🧰 Works locally without browser automation
 
-📦 How It Works
+
+## 📦 How It Works
 
 The crossword website loads puzzle data through a JSON API request.
 This project simply:
@@ -30,7 +31,7 @@ Builds the crossword grid
 
 Displays the puzzle in a clean format
 
-🚀 Usage
+## 🚀 Usage
 Option 1 — Automatically Load Today's Crossword
 
 Run the program and choose y for today's crossword:
@@ -44,20 +45,19 @@ u can find it by inspecting the browsers api's when entering the [website]([url]
 
 Example request:
 
-https://firebasestorage.googleapis.com/v0/b/firebase-crosswords-heb.appspot.com/o/crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json
-
+```https://firebasestorage.googleapis.com/v0/b/firebase-crosswords-heb.appspot.com/o/crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json ```
 or
 
-https://firebasestorage.googleapis.com/v0/b/firebase-crosswords-heb.appspot.com/o/crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json?alt=media&token=07daaf72-81a9-4ab2-a982-ca4802b72b7d
+``` https://firebasestorage.googleapis.com/v0/b/firebase-crosswords-heb.appspot.com/o/crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json?alt=media&token=07daaf72-81a9-4ab2-a982-ca4802b72b7d ```
 
 Run:
 
-python crossword.py 
+``` python crossword.py ```
 
 choose n for today's crossword, and enter dates from the request:
 crosswords%2Fhe%2Fdaily%2F2018%2F12%2F19.json
 
-🛠 Requirements
+## 🛠 Requirements
 
 Python 3.10+
 
@@ -65,8 +65,9 @@ requests
 
 Install dependencies:
 
-pip install requests
-⚠️ Disclaimer
+``` pip install requests ```
+
+## ⚠️ Disclaimer
 
 This project is intended for educational purposes only to demonstrate:
 
@@ -78,6 +79,5 @@ programmatic grid generation
 
 Please respect the terms of service of the crossword provider.
 
-📜 License
-
-all permitted
+### 📜 License
+MIT
